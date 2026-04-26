@@ -370,6 +370,11 @@ Java Solution:
 pub struct StackQ7ValidSubarrays {}
 
 impl StackQ7ValidSubarrays {
+    // AI-SUMMARY:
+    // Purpose: This function counts the number of valid subarrays where the leftmost element is the smallest.
+    // Key behavior: It iterates through the input array, maintaining a monotonically increasing stack of elements, and increments a counter by the stack's size for each element.
+    // Side effects: None
+    // Confidence: high
     pub fn valid_subarrays(nums: Vec<i32>) -> i32 {
         let mut stack: Vec<i32> = Vec::new();
         let mut count = 0;
